@@ -43,7 +43,7 @@ On any **Ubuntu / Debian VPS** (or InstaBox sandbox):
 5. **Pre-create your free keys** (keep them private — never share publicly!):
    - **Telegram Bot Token**: message **`@BotFather`** → `/newbot` → copy the token.
    - **Your Telegram User ID**: message **`@userinfobot`** (or send `/myid` to your bot later) → copy the numeric ID.
-   - **Optional — TTS.ai API Key**: sign up at [tts.ai](https://tts.ai) for voice notes & 2D Reels (`kokoro / af_heart` English & `indic-parler / ta_kavya` Tamil).
+   - **Optional — TTS.ai API Key**: sign up at [tts.ai](https://tts.ai/?ref=7Sve7PrQ9d) for voice notes & 2D Reels (`kokoro / af_heart` English & `indic-parler / ta_kavya` Tamil).
 
 ---
 
@@ -54,7 +54,7 @@ Clone https://github.com/Madhesh0727/mirsuh-studio-kit.git into my workspace,
 run bash install.sh, ask me for my:
 1. TELEGRAM_BOT_TOKEN (from @BotFather)
 2. TELEGRAM_ALLOWED_USER_ID (my numeric Telegram ID)
-3. TTS_AI_KEY (optional, from tts.ai for voice notes & Reels)
+3. TTS_AI_KEY (optional, from https://tts.ai/?ref=7Sve7PrQ9d for voice notes & Reels)
 Write them securely to .env (chmod 600 — never print them back),
 enable mirsuh-telegram.service and mirsuh-daily.timer,
 and run a quick health check confirming both services are active!
