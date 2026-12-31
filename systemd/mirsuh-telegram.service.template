@@ -1,0 +1,27 @@
+[Unit]
+Description=Mirsuh Studio Telegram Super-Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__USER__
+WorkingDirectory=__INSTALL_DIR__
+Environment=HOME=__HOME__
+Environment=USER=__USER__
+Environment=LOGNAME=__USER__
+Environment=LANG=C.UTF-8
+Environment=SSH_CONNECTION=1
+Environment=PATH=__HOME__/.local/bin:/usr/local/bin:/usr/bin:/bin
+EnvironmentFile=__INSTALL_DIR__/.env
+ExecStart=/usr/bin/python3 __INSTALL_DIR__/telegram_bot.py
+Restart=always
+RestartSec=10
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

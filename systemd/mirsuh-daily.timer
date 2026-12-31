@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Mirsuh Brain 3x daily (9:00 AM, 5:30 PM, 9:30 PM IST)
+
+[Timer]
+OnCalendar=*-*-* 03:30:00 UTC
+OnCalendar=*-*-* 12:00:00 UTC
+OnCalendar=*-*-* 16:00:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target
