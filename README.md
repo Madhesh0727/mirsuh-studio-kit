@@ -12,7 +12,42 @@ Deploy a **100% private, end-to-end controlled Telegram AI agent** on your own L
 
 ---
 
-## Easiest Setup — Paste This Into `agy` on Your VPS!
+## Step 0 — Install `agy` CLI & Prerequisites (First Time Only)
+
+On any **Ubuntu / Debian VPS** (or InstaBox sandbox):
+
+1. **Install basic prerequisites (`curl`, `git`, `sudo`)**:
+   ```bash
+   sudo apt update && sudo apt install -y curl git sudo
+   ```
+2. **Install official Google Antigravity CLI (`agy`)**:
+   ```bash
+   curl -fsSL https://antigravity.google/cli/install.sh | bash
+   echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
+   agy --version
+   ```
+3. **Sign in to `agy` once**:
+   ```bash
+   agy login
+   ```
+   *(Over headless SSH, use `agy --hub` if you prefer its browser sign-in UI.)*
+4. **Launch `agy` with Turbo (Auto-Approve) or Auto Mode**:
+   - **Safer Auto Mode (recommended)**:
+     ```bash
+     agy --mode auto
+     ```
+   - **Full Turbo Mode** *(auto-approves all tool calls — only use with trusted repos & prompts!)*:
+     ```bash
+     agy --dangerously-skip-permissions
+     ```
+5. **Pre-create your free keys** (keep them private — never share publicly!):
+   - **Telegram Bot Token**: message **`@BotFather`** → `/newbot` → copy the token.
+   - **Your Telegram User ID**: message **`@userinfobot`** (or send `/myid` to your bot later) → copy the numeric ID.
+   - **Optional — TTS.ai API Key**: sign up at [tts.ai](https://tts.ai) for voice notes & 2D Reels (`kokoro / af_heart` English & `indic-parler / ta_kavya` Tamil).
+
+---
+
+## Step 1 — Paste This One-Shot Prompt Into `agy`!
 
 ```text
 Clone https://github.com/Madhesh0727/mirsuh-studio-kit.git into my workspace,
